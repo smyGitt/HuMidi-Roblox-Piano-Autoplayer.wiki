@@ -78,8 +78,8 @@ PedalAI is HuMidi's own pedal system. It was trained by smyGitt for HuMidi. It u
 
 Then two lines decide what the pedal does:
 
-- **On line (green).** When the score goes above this line, the pedal goes down.
-- **Off line (red).** When the score goes below this line, the pedal comes up.
+- **On line.** When the score goes above this line, the pedal goes down.
+- **Off line.** When the score goes below this line, the pedal comes up.
 
 **Threshold curves.** In most programs, a line like this would be one fixed number. In HuMidi the lines are curves that change as the song goes on. A calm part and a busy part can use different settings. HuMidi makes the curves for you automatically for every song. It uses Otsu's method, which is a classic way to split values into a low group and a high group, and it uses it over small stretches of the song one after another, so the curves follow the song. After that you can change them yourself in the curve editor: add points, drag them around, zoom in, and watch the pedal-down parts update right away. The curve system, the way the automatic curves are made, and the live preview are all HuMidi's own design.
 

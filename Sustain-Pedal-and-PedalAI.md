@@ -31,13 +31,13 @@ This switch is in the same card. It decides which notes the pedal is made from.
 
 ![The PedalAI card](https://raw.githubusercontent.com/wiki/smyGitt/HuMidi-Roblox-Piano-Autoplayer/images/pedalai-card.jpg)
 
-PedalAI is HuMidi's own pedal system. It was designed and trained for HuMidi by smyGitt. The picture above is the PedalAI card after a pedal was made.
+PedalAI is HuMidi's own pedal system. It was designed and trained for HuMidi by smyGitt. The picture above is the PedalAI card after PedalAI made the pedal for a real MIDI file (a piano piece of about three and a half minutes). The colors follow your [theme](Themes), so yours may look different.
 
 ### What you see on the card
 
 - **Statistics box.** The average, shortest and longest time the pedal is held, and how many times it is pressed each minute.
 - **Regenerate.** Makes the pedal again, using the current curves.
-- **The chart.** The blue line is how sure PedalAI is, moment by moment, that the pedal should be down. The brown parts are the stretches where the pedal ends up being held down. The green line is the **On threshold** and the red line is the **Off threshold**.
+- **The chart.** The wavy line shows how sure PedalAI is, moment by moment, that the pedal should be down. The shaded stripes are the stretches where the pedal ends up being held down. The two smooth lines are the **On threshold** and the **Off threshold**. The key under the chart shows which color is which.
 - **Info icon.** Explains the two thresholds.
 - **Pencil icon.** Opens the curve editor.
 - **Reset icon.** Puts back the automatic curves.
